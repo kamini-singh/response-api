@@ -1,0 +1,896 @@
+Running Simple Single Question Conversation...
+=== Simple Single Question Conversation ===
+Enter your question: write a very long story in 2000 words
+Response ID: resp_0523ada0b19bf1e80068e4d81ee83c8190ac1414c275b7ebfd
+Polling 1 (status: queued)...
+{
+  "id": "resp_0523ada0b19bf1e80068e4d81ee83c8190ac1414c275b7ebfd",
+  "object": "response",
+  "created_at": 1759827998,
+  "status": "queued",
+  "background": true,
+  "content_filters": null,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": null,
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "model": "o3",
+  "output": [],
+  "parallel_tool_calls": true,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "reasoning": {
+    "effort": "medium",
+    "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "auto",
+  "store": true,
+  "temperature": 1.0,
+  "text": {
+    "format": {
+      "type": "text"
+    },
+    "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": null,
+  "user": null,
+  "metadata": {}
+}
+Polling 2 (status: queued)...
+{
+  "id": "resp_0523ada0b19bf1e80068e4d81ee83c8190ac1414c275b7ebfd",
+  "object": "response",
+  "created_at": 1759827998,
+  "status": "queued",
+  "background": true,
+  "content_filters": null,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": null,
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "model": "o3",
+  "output": [],
+  "parallel_tool_calls": true,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "reasoning": {
+    "effort": "medium",
+    "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "auto",
+  "store": true,
+  "temperature": 1.0,
+  "text": {
+    "format": {
+      "type": "text"
+    },
+    "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": null,
+  "user": null,
+  "metadata": {}
+}
+Polling 3 (status: queued)...
+{
+  "id": "resp_0523ada0b19bf1e80068e4d81ee83c8190ac1414c275b7ebfd",
+  "object": "response",
+  "created_at": 1759827998,
+  "status": "queued",
+  "background": true,
+  "content_filters": null,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": null,
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "model": "o3",
+  "output": [],
+  "parallel_tool_calls": true,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "reasoning": {
+    "effort": "medium",
+    "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "auto",
+  "store": true,
+  "temperature": 1.0,
+  "text": {
+    "format": {
+      "type": "text"
+    },
+    "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": null,
+  "user": null,
+  "metadata": {}
+}
+Polling 4 (status: queued)...
+{
+  "id": "resp_0523ada0b19bf1e80068e4d81ee83c8190ac1414c275b7ebfd",
+  "object": "response",
+  "created_at": 1759827998,
+  "status": "queued",
+  "background": true,
+  "content_filters": null,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": null,
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "model": "o3",
+  "output": [],
+  "parallel_tool_calls": true,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "reasoning": {
+    "effort": "medium",
+    "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "auto",
+  "store": true,
+  "temperature": 1.0,
+  "text": {
+    "format": {
+      "type": "text"
+    },
+    "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": null,
+  "user": null,
+  "metadata": {}
+}
+Polling 5 (status: queued)...
+{
+  "id": "resp_0523ada0b19bf1e80068e4d81ee83c8190ac1414c275b7ebfd",
+  "object": "response",
+  "created_at": 1759827998,
+  "status": "queued",
+  "background": true,
+  "content_filters": null,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": null,
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "model": "o3",
+  "output": [],
+  "parallel_tool_calls": true,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "reasoning": {
+    "effort": "medium",
+    "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "auto",
+  "store": true,
+  "temperature": 1.0,
+  "text": {
+    "format": {
+      "type": "text"
+    },
+    "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": null,
+  "user": null,
+  "metadata": {}
+}
+Polling 6 (status: queued)...
+{
+  "id": "resp_0523ada0b19bf1e80068e4d81ee83c8190ac1414c275b7ebfd",
+  "object": "response",
+  "created_at": 1759827998,
+  "status": "queued",
+  "background": true,
+  "content_filters": null,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": null,
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "model": "o3",
+  "output": [],
+  "parallel_tool_calls": true,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "reasoning": {
+    "effort": "medium",
+    "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "auto",
+  "store": true,
+  "temperature": 1.0,
+  "text": {
+    "format": {
+      "type": "text"
+    },
+    "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": null,
+  "user": null,
+  "metadata": {}
+}
+Polling 7 (status: queued)...
+{
+  "id": "resp_0523ada0b19bf1e80068e4d81ee83c8190ac1414c275b7ebfd",
+  "object": "response",
+  "created_at": 1759827998,
+  "status": "queued",
+  "background": true,
+  "content_filters": null,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": null,
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "model": "o3",
+  "output": [],
+  "parallel_tool_calls": true,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "reasoning": {
+    "effort": "medium",
+    "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "auto",
+  "store": true,
+  "temperature": 1.0,
+  "text": {
+    "format": {
+      "type": "text"
+    },
+    "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": null,
+  "user": null,
+  "metadata": {}
+}
+Polling 8 (status: queued)...
+{
+  "id": "resp_0523ada0b19bf1e80068e4d81ee83c8190ac1414c275b7ebfd",
+  "object": "response",
+  "created_at": 1759827998,
+  "status": "queued",
+  "background": true,
+  "content_filters": null,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": null,
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "model": "o3",
+  "output": [],
+  "parallel_tool_calls": true,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "reasoning": {
+    "effort": "medium",
+    "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "auto",
+  "store": true,
+  "temperature": 1.0,
+  "text": {
+    "format": {
+      "type": "text"
+    },
+    "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": null,
+  "user": null,
+  "metadata": {}
+}
+Polling 9 (status: queued)...
+{
+  "id": "resp_0523ada0b19bf1e80068e4d81ee83c8190ac1414c275b7ebfd",
+  "object": "response",
+  "created_at": 1759827998,
+  "status": "queued",
+  "background": true,
+  "content_filters": null,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": null,
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "model": "o3",
+  "output": [],
+  "parallel_tool_calls": true,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "reasoning": {
+    "effort": "medium",
+    "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "auto",
+  "store": true,
+  "temperature": 1.0,
+  "text": {
+    "format": {
+      "type": "text"
+    },
+    "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": null,
+  "user": null,
+  "metadata": {}
+}
+Polling 10 (status: queued)...
+{
+  "id": "resp_0523ada0b19bf1e80068e4d81ee83c8190ac1414c275b7ebfd",
+  "object": "response",
+  "created_at": 1759827998,
+  "status": "queued",
+  "background": true,
+  "content_filters": null,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": null,
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "model": "o3",
+  "output": [],
+  "parallel_tool_calls": true,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "reasoning": {
+    "effort": "medium",
+    "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "auto",
+  "store": true,
+  "temperature": 1.0,
+  "text": {
+    "format": {
+      "type": "text"
+    },
+    "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": null,
+  "user": null,
+  "metadata": {}
+}
+Polling 11 (status: queued)...
+{
+  "id": "resp_0523ada0b19bf1e80068e4d81ee83c8190ac1414c275b7ebfd",
+  "object": "response",
+  "created_at": 1759827998,
+  "status": "queued",
+  "background": true,
+  "content_filters": null,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": null,
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "model": "o3",
+  "output": [],
+  "parallel_tool_calls": true,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "reasoning": {
+    "effort": "medium",
+    "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "auto",
+  "store": true,
+  "temperature": 1.0,
+  "text": {
+    "format": {
+      "type": "text"
+    },
+    "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": null,
+  "user": null,
+  "metadata": {}
+}
+Polling 12 (status: queued)...
+{
+  "id": "resp_0523ada0b19bf1e80068e4d81ee83c8190ac1414c275b7ebfd",
+  "object": "response",
+  "created_at": 1759827998,
+  "status": "queued",
+  "background": true,
+  "content_filters": null,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": null,
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "model": "o3",
+  "output": [],
+  "parallel_tool_calls": true,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "reasoning": {
+    "effort": "medium",
+    "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "auto",
+  "store": true,
+  "temperature": 1.0,
+  "text": {
+    "format": {
+      "type": "text"
+    },
+    "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": null,
+  "user": null,
+  "metadata": {}
+}
+Polling 13 (status: queued)...
+{
+  "id": "resp_0523ada0b19bf1e80068e4d81ee83c8190ac1414c275b7ebfd",
+  "object": "response",
+  "created_at": 1759827998,
+  "status": "queued",
+  "background": true,
+  "content_filters": null,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": null,
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "model": "o3",
+  "output": [],
+  "parallel_tool_calls": true,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "reasoning": {
+    "effort": "medium",
+    "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "auto",
+  "store": true,
+  "temperature": 1.0,
+  "text": {
+    "format": {
+      "type": "text"
+    },
+    "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": null,
+  "user": null,
+  "metadata": {}
+}
+Polling 14 (status: queued)...
+{
+  "id": "resp_0523ada0b19bf1e80068e4d81ee83c8190ac1414c275b7ebfd",
+  "object": "response",
+  "created_at": 1759827998,
+  "status": "queued",
+  "background": true,
+  "content_filters": null,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": null,
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "model": "o3",
+  "output": [],
+  "parallel_tool_calls": true,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "reasoning": {
+    "effort": "medium",
+    "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "auto",
+  "store": true,
+  "temperature": 1.0,
+  "text": {
+    "format": {
+      "type": "text"
+    },
+    "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": null,
+  "user": null,
+  "metadata": {}
+}
+Polling 15 (status: queued)...
+{
+  "id": "resp_0523ada0b19bf1e80068e4d81ee83c8190ac1414c275b7ebfd",
+  "object": "response",
+  "created_at": 1759827998,
+  "status": "queued",
+  "background": true,
+  "content_filters": null,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": null,
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "model": "o3",
+  "output": [],
+  "parallel_tool_calls": true,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "reasoning": {
+    "effort": "medium",
+    "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "auto",
+  "store": true,
+  "temperature": 1.0,
+  "text": {
+    "format": {
+      "type": "text"
+    },
+    "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": null,
+  "user": null,
+  "metadata": {}
+}
+Polling 16 (status: queued)...
+{
+  "id": "resp_0523ada0b19bf1e80068e4d81ee83c8190ac1414c275b7ebfd",
+  "object": "response",
+  "created_at": 1759827998,
+  "status": "queued",
+  "background": true,
+  "content_filters": null,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": null,
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "model": "o3",
+  "output": [],
+  "parallel_tool_calls": true,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "reasoning": {
+    "effort": "medium",
+    "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "auto",
+  "store": true,
+  "temperature": 1.0,
+  "text": {
+    "format": {
+      "type": "text"
+    },
+    "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": null,
+  "user": null,
+  "metadata": {}
+}
+Polling 17 (status: queued)...
+{
+  "id": "resp_0523ada0b19bf1e80068e4d81ee83c8190ac1414c275b7ebfd",
+  "object": "response",
+  "created_at": 1759827998,
+  "status": "queued",
+  "background": true,
+  "content_filters": null,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": null,
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "model": "o3",
+  "output": [],
+  "parallel_tool_calls": true,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "reasoning": {
+    "effort": "medium",
+    "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "auto",
+  "store": true,
+  "temperature": 1.0,
+  "text": {
+    "format": {
+      "type": "text"
+    },
+    "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": null,
+  "user": null,
+  "metadata": {}
+}
+Polling 18 (status: queued)...
+{
+  "id": "resp_0523ada0b19bf1e80068e4d81ee83c8190ac1414c275b7ebfd",
+  "object": "response",
+  "created_at": 1759827998,
+  "status": "queued",
+  "background": true,
+  "content_filters": null,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": null,
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "model": "o3",
+  "output": [],
+  "parallel_tool_calls": true,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "reasoning": {
+    "effort": "medium",
+    "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "auto",
+  "store": true,
+  "temperature": 1.0,
+  "text": {
+    "format": {
+      "type": "text"
+    },
+    "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": null,
+  "user": null,
+  "metadata": {}
+}
+Polling 19 (status: queued)...
+{
+  "id": "resp_0523ada0b19bf1e80068e4d81ee83c8190ac1414c275b7ebfd",
+  "object": "response",
+  "created_at": 1759827998,
+  "status": "queued",
+  "background": true,
+  "content_filters": null,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": null,
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "model": "o3",
+  "output": [],
+  "parallel_tool_calls": true,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "reasoning": {
+    "effort": "medium",
+    "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "auto",
+  "store": true,
+  "temperature": 1.0,
+  "text": {
+    "format": {
+      "type": "text"
+    },
+    "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": null,
+  "user": null,
+  "metadata": {}
+}
+Polling 20 (status: queued)...
+{
+  "id": "resp_0523ada0b19bf1e80068e4d81ee83c8190ac1414c275b7ebfd",
+  "object": "response",
+  "created_at": 1759827998,
+  "status": "queued",
+  "background": true,
+  "content_filters": null,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": null,
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "model": "o3",
+  "output": [],
+  "parallel_tool_calls": true,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "reasoning": {
+    "effort": "medium",
+    "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "auto",
+  "store": true,
+  "temperature": 1.0,
+  "text": {
+    "format": {
+      "type": "text"
+    },
+    "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": null,
+  "user": null,
+  "metadata": {}
+}
+Polling 21 (status: completed)...
+{
+  "id": "resp_0523ada0b19bf1e80068e4d81ee83c8190ac1414c275b7ebfd",
+  "object": "response",
+  "created_at": 1759827998,
+  "status": "completed",
+  "background": true,
+  "content_filters": null,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": null,
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "model": "o3",
+  "output": [
+    {
+      "id": "rs_0523ada0b19bf1e80068e4d81fd2bc8190be0d301bc22e2295",
+      "type": "reasoning",
+      "summary": []
+    },
+    {
+      "id": "msg_0523ada0b19bf1e80068e4d8252d38819091e721fb7bafe48e",
+      "type": "message",
+      "status": "completed",
+      "content": [
+        {
+          "type": "output_text",
+          "annotations": [],
+          "logprobs": [],
+          "text": "The Clocksmith of Embervale  \n\n1. In the rose\u2013gold hush that followed every Embervale sunset, the town\u2019s shutters rattled like dice as the mountain wind began its nightly games. Only one glow remained steadfast in every season: the octagonal window of Finnegan Reed\u2019s clock shop. From behind the glass, gears chimed like distant crickets while brass pendulums swung through restless shadows. Children whispered that the window itself was an eye, forever watching the cobblestones. Grown-ups swore the old clocksmith was harmless, but they always tugged their coats closer when they hurried past. Finnegan, thin as a reed in truth as well as name, simply kept working. His fingers smelled of cedar sawdust and hot oil, and the songs in his head were older than any map still nailed to the guildhall. On this particular evening, he soldered a filigreed minute hand whose latticework resembled climbing ivy, unaware that tomorrow the hand would start a chain of events no sandglass could measure.\n\n2. The customer who had ordered the ornate piece was Mara Quill, a parchment vendor whose laughter could startle pigeons into flight. She arrived precisely at moonrise and carried a braided hemp satchel lined with violet silk. Mara was young, but her dark eyes scanned shelves the way an archivist scans centuries. She and Finnegan traded pleasantries, the sort that travel only as far as the short bridge between two cautious hearts. Before leaving, she placed three silver crowns on the counter and slipped a folded scrap of indigo paper under them. \u201CFor after you lock up,\u201D she whispered. Then she vanished into the night, quick and silent, a violinist\u2019s staccato in human form. Finnegan flipped the OPEN sign to CLOSED, poured himself a thimble of cherry cordial, and unfolded the paper. Its edges were scorched, as though rescued from a hearth. Scrawled within: A clock that knows where it\u2019s going can teach the world where it has been.\n\n3. As riddles went, it tasted of coal dust and prophecy, but Finnegan had chewed plenty stranger in his seventy-odd years. He shrugged, tucked the note beside his favorite drafting compass, and climbed the narrow stairway to the loft above the shop. His bedpost was a repurposed grandfather-clock case, its empty face staring blankly like a beheaded statue. He slept beneath quilts embroidered with constellations, a habit inherited from his mother, who\u2019d insisted that dreams navigated by starlight never got lost. That night, however, starlight proved a poor compass. His sleep splintered into flashes: gears grinding backward, rivers running uphill, Mara\u2019s silhouette striding along a corridor made of mirrors. Each reflection showed a different Mara\u2014older, younger, wounded, triumphant\u2014until one version turned, met Finnegan\u2019s gaze, and mouthed a plea. He awoke soaked in sweat, the dawn horn of Embervale\u2019s milk wagon wailing like a dirge. Somewhere below, one of his workshop cuckoos sang six and promptly fell apart, springs leaping across the floor.\n\n4. By midmorning, the town square chimed with the hammer of the itinerant blacksmith, the squawks of bartering fishwives, and the giddy squeals of schoolchildren freed for planting week. Finnegan pushed a wheeled cart laden with completed repairs toward the delivery depot. Halfway there, he encountered Mara outside the perfumery, examining vials of lavender distillate. Her smile was subdued, as though weighted by unspoken machinery. \u201CDid you read the note?\u201D she asked. He nodded, then hesitated\u2014too many questions clogged the doorway of his mouth. Mara spared him the trouble. \u201CThere\u2019s a reason I wanted ivy on that minute hand,\u201D she said. \u201CIvy climbs. Time should, too.\u201D Before Finnegan could reply, an out-of-scale toll rang from the belfry on Sparrow Street: thirteen strokes instead of eleven. Mothers gasped. Merchants froze mid-haggle. Even the pigeons obeyed the foreign cadence, spiraling skyward like a shudder. Finnegan\u2019s cart rolled unattended down a slope while he and Mara locked eyes, silently agreeing that the town\u2019s heartbeat had just skipped.\n\n5. Embervale\u2019s official chronometer\u2014the mural-sized tower clock commissioned a century earlier by admiralty traders\u2014had never erred, not once, not even during the eclipse that convinced half the population the sky had cracked. Yet its hands now pointed at an impossible truth: midday had arrived two hours before the sun permitted it. Mayor Grinstead convened an emergency conclave. Scholars blamed atmospheric refraction; priests cited meddlesome spirits. Finnegan offered to inspect the tower\u2019s movement, but the mayor balked at entrusting municipal time to a private artisan. \u201CWe must show faith in the clock,\u201D Grinstead thundered. \u201CReality will adjust.\u201D Adjust it did: as dusk should have approached, the clock began spinning forward in fits, then pausing, then reversing as though auditioning for a waltz it had forgotten. Shops shuttered in confusion, schoolbells jangled themselves silly, and laughter ricocheted into arguing, then sobbing, until the square sounded like an orchestra tuning for a storm. Finnegan retreated to his workshop, certain he could feel the world tilting.\n\n6. Mara arrived not long after, carrying a bundle wrapped in tar-stained sailcloth. Rain hammered the roof, though the sky was perfectly clear. \u201CIt started when I bought this,\u201D she said, untying the cloth. Inside lay an antique pocket watch, its crystal face a spiderweb of fractures, its hour hand snapped clean off. But the seconds hand ticked valiantly. On the back plate, where a monogram might have been, someone had etched a single ivy vine curling into a question mark. Finnegan\u2019s breath hitched. He lifted the watch to his ear, expecting the usual seven ticks per heart-beat. Instead, he heard strange syncopation: two ticks, a skip, four, a skip, one, a sigh. \u201CIt\u2019s mapping something,\u201D Mara guessed. The words from her note resurfaced in Finnegan\u2019s thoughts. A clock that knows where it\u2019s going\u2026 \u201CDo you know its provenance?\u201D he asked. \u201CSmugglers pulled it from a shipwreck off Farrow Cape,\u201D she answered. \u201CThe manifest was blank. No crew listed. This was all the cargo.\u201D\n\n7. Smugglers, shipwrecks, blank manifests\u2014Finnegan felt the present unraveling like a badly wound spring. He fetched loupe and tweezers, but each time he tried to open the case, the screws shifted minutely, evading contact. Mechanisms didn\u2019t move of their own accord, yet this one clearly refused the indignity of dissection. Mara placed a steadying hand on Finnegan\u2019s arm. \u201CMaybe we shouldn\u2019t force it.\u201D He nodded, reluctant. Then inspiration flared. \u201CThe tower clock,\u201D he muttered. \u201CIt\u2019s become sympathetic to this wanderer.\u201D He explained his theory: the municipal clock served as the town\u2019s temporal anchor; foreign anomalies, like their ivy-marked watch, could disrupt the anchor\u2019s pulse. The answer, he proposed, was to build a companion piece\u2014an equal and opposite pendulum tuned to harmonious frequencies\u2014which could receive the watch\u2019s erratic signals and translate them into stable time. Mara blinked. \u201CYou want to build a translator for a language spoken by seconds?\u201D \u201CPrecisely,\u201D Finnegan grinned, fear and excitement warring like twin minute hands.\n\n8. Over the next three nights, they dismantled half the workshop. Brass gears were re-cut into helical shapes reminiscent of nautilus shells; steel springs were annealed until they sang in subdued minor chords; sapphire bearings were lapped so smooth that candle flames slid off them without splitting. Mara, dexterous from years of trimming parchment, proved an adept assistant, shaping micro-gaskets from eel-skin and painting radial numerals with comet-dust pigment bought for a queen\u2019s ransom from traveling alchemists. They worked without sleep, tasting time only through bitter coffee and the sweet cadence of collaboration. Embervale outside grew stranger by the hour: mornings became feverishly bright and twenty-three minutes long; afternoons stretched like treacle, sometimes refusing to end; Thursday arrived twice, causing a bewildered baker to celebrate his birthday twice without aging a second. The populace teetered on revolt. Mayor Grinstead deputized the militia. Through his loft window, Finnegan watched torches gather like fireflies born from panic.\n\n9. At dawn on the fourth day, with a catalytic click that thrilled marrow, the companion device came alive. They called it the Ivyheart. Formed around a rose-quartz pendulum rod, its escapement resembled intertwining branches, each leaf-shaped pallet catching the gear teeth in a patient duet. The housing, cast from meteor-iron, bore no numerals\u2014only an inlaid labyrinth, hinting that journeys matter more than destinations. Finnegan set the pocket watch beside Ivyheart. The moment the two tickers synchronized, a soundless tremor rippled across the shop. Shelves realigned themselves; fractured cuckoo birds stitched their own seams; dust motes froze in midair, then drifted upward as though gravity had signed a temporary truce. Mara peered outside: the streets were still, citizens paused in mid-stride, yet unafraid, their faces serene, lit by an amber glow that seemed to emanate from nowhere and everywhere. Time, for a breathless instant, had chosen to hover.\n\n10. The trance broke when the tower clock tolled a resonant, measured twelve. It was noon by sun and mechanism alike. People exhaled. Chickens resumed pecking. A fountain splashed as if it had held its burble to listen. The Ivyheart\u2019s pendulum swung with monarchal confidence, each arc dictating harmony. Finnegan laughed, a bright, jagged sound he\u2019d not made since childhood. Yet Mara remained somber. \u201CWe cured the symptom,\u201D she said. \u201CBut the watch still hasn\u2019t told us where it\u2019s going.\u201D Finnegan examined the labyrinth\u2019s inlay. A subtle glow traced pathways toward the center, then branched outward into a new, previously invisible track. He fetched the indigo note and compared scripts. Identical hand. \u201CMara,\u201D he murmured, \u201Cyou wrote this, but not yet.\u201D She paled. The revelations stacked: multiple versions of herself from the dream, the mirrored corridor, the note\u2019s future handwriting. The Ivyheart was not merely a stabilizer\u2014it was a signpost. And its arrow pointed somewhere beyond Embervale.\n\n11. That night, they followed the labyrinth\u2019s illuminated trail. It led northeast, through pine forests that smelled of resin-and-fear cocktails, toward Farrow Cape where the shipwreck had slept. The pocket watch ticked louder with every mile, as though recognizing familiar sands. They camped on a cliff where the moon painted the water silver. Below, the warped hull of a schooner jutted from snarled rocks. At low tide, they scrambled down. Barnacles crusted the planks like stubborn memories. Mara traced faded lettering: Cadenza. Inside the hold, phosphorescent algae lit slanted walls. Finnegan\u2019s lantern revealed skeletal remains wearing chain-mail uniforms from no known fleet. At the center of the cargo bay, a pillar of fused sand\u2014glass birthed by some ancient heat\u2014encased a cavity exactly the size of the Ivyheart. Mara gasped; Finnegan steadied her. \u201CWe didn\u2019t build a companion piece,\u201D he whispered. \u201CWe rebuilt a missing heart.\u201D\n\n12. Carefully, they slid Ivyheart into the glass cradle. The device locked in place with a purr, as if the ship itself sighed relief. Wood groaned; masts re-knitted fibers; tattered sails inflated with phantom wind. The wreck began rewinding its demise. Water that had flooded compartments retreated in shimmering columns. Broken beams re-clenched nails. When the process finished, the Cadenza floated, pristine, bobbing gently though the tide remained out. Footprints of moonlight danced across reborn decks. A bell rang, summoning a crew that no longer existed. Finnegan and Mara moved as though within an old ballad nobody else remembered. Near the helm, a chart table unfolded on its own, revealing maps half-inked, islands sketched like promises. The maps\u2019 coastline matched Embervale\u2019s\u2014but rivers flowed contrary, mountains inverted. A mirror world.\n\n13. The pocket watch chimed, but not with hours. Instead, words emerged from the ticks, Morse-like: Pilot. Seek. Mend. Mara understood without knowing how. \u201CThe ship wants a captain,\u201D she told Finnegan. \u201COne who can navigate broken time.\u201D She lifted the watch\u2019s chain over her head; it lay against her sternum like a second, impatient heartbeat. Finnegan recognized destiny\u2019s silhouette: Mara was to helm the Cadenza between worlds, repairing fractures where moments leaked, typing ivy onto timelines so they could climb toward better sunlight. Tears blurred his sight. She squeezed his hand. \u201CI\u2019ll come back,\u201D she vowed. \u201CClocks circle\u2014so will I.\u201D Together they raised the anchor. No crew appeared, yet ropes coiled and sails trimmed as though invisible hands served. When the tide rushed in at last, it moved circularly, a whirlpool lying on its side. The Cadenza slid into that corridor of water and starlight, leaving only hushed foam and two footprints of dream on the shore.\n\n14. Finnegan returned to Embervale alone, carrying the indigo note whose ink was now fresh, not singed. On the back he penned new words: A world that knows where she\u2019s going can teach a clock why it must keep ticking. He sealed the shop, but left the octagonal window lit each night as a lighthouse for out-of-joint seconds seeking harbor. The tower clock never faltered again, yet once a year, at the exact minute the Cadenza vanished, Mayor Grinstead and every citizen heard distant bells weaving through the wind\u2014an unscored music hinting that someone somewhere was stitching minutes back into hours. Whenever that phantom ringing drifted down the ridges, Finnegan would raise his spyglass to the horizon. Some evenings he\u2019d glimpse a sail minted from moonshine, carving canals through the sky instead of the sea, ivy green sigils glowing on its canvas. Then the old clocksmith would laugh his jagged laugh, tighten a gear, and whisper, \u201CSteady on, Captain Mara Quill. Steady on, my friend.\u201D"
+        }
+      ],
+      "role": "assistant"
+    }
+  ],
+  "parallel_tool_calls": true,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "reasoning": {
+    "effort": "medium",
+    "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "store": true,
+  "temperature": 1.0,
+  "text": {
+    "format": {
+      "type": "text"
+    },
+    "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tools": [],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+    "input_tokens": 16,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 3619,
+    "output_tokens_details": {
+      "reasoning_tokens": 512
+    },
+    "total_tokens": 3635
+  },
+  "user": null,
+  "metadata": {}
+}
+Done.
